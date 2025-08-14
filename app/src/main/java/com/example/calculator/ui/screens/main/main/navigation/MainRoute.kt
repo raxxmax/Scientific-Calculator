@@ -6,6 +6,7 @@ import androidx.navigation.NavHostController
 import androidx.navigation.NavOptionsBuilder
 import androidx.navigation.compose.composable
 import com.example.calculator.ui.screens.main.constants.navigation.navigateToConstants
+import com.example.calculator.ui.screens.main.equations.navigation.navigateToEquations
 import com.example.calculator.ui.screens.main.main.MainScreen
 import com.example.calculator.ui.screens.main.main.MainScreenViewmodel
 import com.example.calculator.ui.screens.main.triangleCalculator.navigation.navigateToTriangle
@@ -27,7 +28,8 @@ fun NavGraphBuilder.mainScreen(
             viewmodel = MainScreenViewmodel(),
             navigateToUnitConversion = { navController.navigateToUnitConversion() },
             navigateToTriangle = { navController.navigateToTriangle() },
-            navigateToConstants = { navController.navigateToConstants() }
+            navigateToConstants = { navController.navigateToConstants() },
+            navigateToEquations = { navController.navigateToEquations() },
         )
     }
 }
