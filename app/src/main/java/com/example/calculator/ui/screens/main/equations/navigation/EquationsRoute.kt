@@ -6,6 +6,7 @@ import androidx.navigation.NavHostController
 import androidx.navigation.NavOptionsBuilder
 import androidx.navigation.compose.composable
 import com.example.calculator.ui.screens.main.constants.navigation.navigateToConstants
+import com.example.calculator.ui.screens.main.currency.navigation.navigateToCurrency
 import com.example.calculator.ui.screens.main.equations.EquationsScreen
 import com.example.calculator.ui.screens.main.equations.info.navigation.navigateToEquationsInfo
 import com.example.calculator.ui.screens.main.main.navigation.navigateToMain
@@ -32,6 +33,7 @@ fun NavGraphBuilder.equationsScreen(
             navigateToConstants = { navController.navigateToConstants() },
             navigateToMatrix = { navController.navigateToMatrix() },
             navigateToEquationsInfo = { navController.navigateToEquationsInfo() },
+            navigateToCurrency = { navController.navigateToCurrency() }
         )
     }
 }
