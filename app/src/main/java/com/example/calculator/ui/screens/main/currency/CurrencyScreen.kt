@@ -43,6 +43,7 @@ fun CurrencyScreen(
     navigateToConstants: () -> Unit,
     navigateToEquations: () -> Unit,
     navigateToMatrix: () -> Unit,
+    navigateToCombinatorics: () -> Unit,
     viewModel: CurrencyScreenViewModel
 ) {
     val state = viewModel.uiState.collectAsStateWithLifecycle().value
@@ -61,6 +62,7 @@ fun CurrencyScreen(
         navigateToEquations = navigateToEquations,
         navigateToMatrix = navigateToMatrix,
         navigateToCurrency = {  },
+        navigateToCombinatorics = navigateToCombinatorics,
         drawerState = drawerState
     ) {
         Scaffold(
@@ -151,7 +153,8 @@ fun CurrencyScreenPreview() {
             navigateToConstants = {},
             navigateToEquations = {},
             navigateToMatrix = {},
-            viewModel = viewModel
+            viewModel = viewModel,
+            navigateToCombinatorics = {},
         )
     }
 }
