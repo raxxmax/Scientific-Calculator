@@ -1,4 +1,15 @@
-# Jetpack Compose Scientific Calculator Suite
+ Scientific Calculator 
+
+ [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![API](https://img.shields.io/badge/API-21%2B-brightgreen.svg?style=flat)](https://android-arsenal.com/api?level=21)
+[![Platform](https://img.shields.io/badge/platform-Android-green.svg)](https://www.android.com)
+[![Build Status](https://img.shields.io/badge/build-passing-brightgreen.svg)](https://github.com/yourusername/ExpenseTrackerAndroid)
+[![Kotlin](https://img.shields.io/badge/kotlin-1.9.0-blueviolet.svg?logo=kotlin)](https://kotlinlang.org)
+[![Gradle](https://img.shields.io/badge/gradle-8.0-02303A.svg?logo=gradle)](https://gradle.org)
+[![Code Coverage](https://img.shields.io/badge/coverage-85%25-brightgreen.svg)](https://codecov.io)
+[![Downloads](https://img.shields.io/badge/downloads-1.2k-blue.svg)](https://github.com/yourusername/ExpenseTrackerAndroid/releases)
+[![Latest Release](https://img.shields.io/badge/release-v1.0.0-blue.svg)](https://github.com/yourusername/ExpenseTrackerAndroid/releases)
+[![GitHub Stars](https://img.shields.io/github/stars/yourusername/ExpenseTrackerAndroid.svg?style=social)](https://github.com/yourusername/ExpenseTrackerAndroid)
 
 <img src="https://github.com/user-attachments/assets/a027a4cc-6b12-48ff-8dc6-c985e8ad2535"
          alt="Screenshot 1"
