@@ -124,3 +124,27 @@ Grid( rows = 5, columns = 5, orientation = GridOrientation.DOWN_TO_UP_RIGHT_TO_L
 - Currency conversion powered by Frankfurter API
 - Uses Retrofit + Moshi for JSON parsing
 - Repository + Interactor pattern for clean separation of concerns
+
+## 🤝 Contributing
+
+Contributions are welcome! Please feel free to submit a Pull Request.
+
+1. Fork the project
+2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
+
+## 👥 Author
+
+- Your Name - [@raxxmax](https://github.com/raxxmax)
+
+
+## 📧 Contact
+
+For questions or support, please reach out to: raahulshaarmaa28@gmail.com
+
+---
+
+⭐ Star this repo if you find it helpful!
+
